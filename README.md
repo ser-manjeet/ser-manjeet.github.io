@@ -7,14 +7,8 @@ Next.js, React, TypeScript, Tailwind CSS and Vitest.
     npm test
 
 ## Publish
-1. Create a public repository named `ser-manjeet.github.io`.
-2. In Settings > Pages, set Source to "GitHub Actions".
-3. In this folder:
-
-       git init -b main
-       git add .
-       git commit -m "Add portfolio"
-       git remote add origin https://github.com/ser-manjeet/ser-manjeet.github.io.git
-       git push -u origin main
+Push changes to `main`. GitHub Actions builds the static site and publishes it to
+the `master` branch, which is configured as this repository's GitHub Pages source.
+The portfolio is available at <https://ser-manjeet.github.io/>.
 
 Edit your content in `app/data.ts` and `app/page.tsx`.
